@@ -1,0 +1,5 @@
+{
+  "selectedJdk": "", 
+  "selectedNdk": "", 
+  "note": "Place embedded toolchains under third_party/jdk/<name>/ and third_party/ndk/<name>/. Use the IDE Settings -> Toolchains to install archives or select an installed toolchain."
+}
